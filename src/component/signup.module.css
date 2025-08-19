@@ -1,0 +1,79 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container{
+    width: 400px;
+    border: 1px solid;
+    display: flex;
+    flex-direction: column;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    border-radius: 10px;
+}
+h1{
+    color: blue;
+    margin: 20px 0 15px 98px;
+}
+.container input{
+    border: 0.2px solid;
+    width: 200px;
+    height: 18px;
+    padding: 12px;
+    margin: 2px auto;
+    border-radius: 8px;
+}
+.container input:focus{
+    outline-color: blue;
+}
+label{
+    margin-left: 98px;
+}
+span{
+    border-radius: 5px;
+    margin-left: 98px;
+    background-color: red;
+    padding: 0 3px 3px 3px;
+    color: rgb(252, 209, 209);
+}
+.spans{
+    margin: 5px 0 15px 0;
+}
+button{
+    height: 30px;
+    width: 200px;
+    background-color: blue;
+    color: white;
+    margin: 5px 0px 20px 98px;
+    border-radius: 8px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+.containercheck{
+    display: flex;
+    justify-content:start;
+}
+.containercheck input{
+    width: 15px;
+    margin-left: 5px;
+    cursor: pointer;
+}
+.login{
+    margin-bottom: 15px;
+}
+.login span{
+    background-color: white;
+    color: #000;
+}
+a{
+    text-decoration: none;
+    font-weight: bold;
+}
