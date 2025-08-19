@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/sign-up/static/css/main.222f4910.css",
+    "main.js": "/sign-up/static/js/main.f21b5ad1.js",
+    "index.html": "/sign-up/index.html",
+    "main.222f4910.css.map": "/sign-up/static/css/main.222f4910.css.map",
+    "main.f21b5ad1.js.map": "/sign-up/static/js/main.f21b5ad1.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.222f4910.css",
+    "static/js/main.f21b5ad1.js"
+  ]
+}
